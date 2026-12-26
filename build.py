@@ -90,6 +90,11 @@ def record(n,b):
     pos = r[0] if r else 1
     label, asset = scans[pos]
     note = '<p>Facsimile only. No transcription or translation has been supplied for this item.</p>'
+    sections = [f'<p><a class="under" href="{c.slug}.html#p{i}">{c.name} ↗</a></p>'
+                for c in reader.ORDER + [reader.HYMN]
+                for i in [next((j for j,v in enumerate(c.entries,1) if v.book == n), None)] if i]
+    if sections:
+        note = '<span class="tag">Read from this manuscript</span>' + ''.join(sections)
     if r:
         _,where,sa,latin,hi,en,observation = map(str,r)
         note = f"""<span class="tag">Normalized excerpt · draft</span><p class="meta">{esc(where)}</p>

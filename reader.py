@@ -3,24 +3,33 @@ from html import escape
 from journey import CHAPTERS
 from epics import EPICS
 
-ORDER = CHAPTERS + EPICS
+from purana import ORIGINS
+from ocean import OCEAN
+from lineage import LINEAGE, HYMN
+
+ORDER = CHAPTERS + ORIGINS + OCEAN + LINEAGE + EPICS
 BASE = 'https://0xr4j.github.io/kaal-chakra/'
-STEPS = ['The first question', 'Other accounts of creation', 'Cosmic cycles', 'Rāma’s journey', 'Arjuna’s choice', 'From manuscripts to today']
+STEPS = ['Creation', 'Other hymns', 'Cosmic cycles', 'Three names', 'First Manu', 'Manvantaras', 'Churning', 'Matsya', 'Vāmana', 'Solar dynasty', 'Rāma’s journey', 'Arjuna’s choice', 'Transmission']
 
 
 def render(page, books, local, root, dial):
     count = sum(len(c.entries) for c in ORDER)
     menu = ''
     md = ['# कालचक्र · Kaal Chakra', '', '**[Start at creation]('+BASE+'srishti.html)　·　[Open the website]('+BASE+')　·　[Manuscript library](CATALOGUE.md)**','',
-          'What was there before the first day? When does the year begin? Why does Arjuna lower his bow? Follow Hindu sacred narratives from the creation hymns to the epics, then trace the surviving texts to the present.','',
+          'What was there before the first day? Why does Brahmā descend a lotus stem? How does a serpent that turns a mountain come to tow a boat? Follow Hindu sacred narratives from the creation hymns to the epics, then trace the surviving texts to the present.','',
           '## Read in order','', 'Each chapter links to the photographed leaves. Read in English or Hindi. The short Sanskrit excerpts omit pitch marks and normalize spacing. The readings are editorial drafts.','']
-    for idx,c in enumerate(ORDER):
+    md.extend([f'[Companion reading · Daśāvatāra in Jayadeva’s order]({BASE}dashavatara.html)', ''])
+    for idx,c in enumerate(ORDER + [HYMN]):
+        companion = c is HYMN
+        number = '✦' if companion else f'{idx+1:02}'
+        step = 'Companion hymn' if companion else STEPS[idx]
+        marker = 'Companion hymn' if companion else f'Chapter {number} of {len(ORDER):02}'
         path = c.slug+'.html'
         entry = c.entries[0]
         asset = local(books[entry.book-1]['scans'][entry.scan][1])
-        menu += f"""<a class="chapter" href="{path}"><b>{idx+1:02}</b><div><span class="tag">{c.heading}　/　{STEPS[idx]}</span><h3>{c.name}</h3><p>{c.intro}</p></div>
+        menu += f"""<a class="chapter" href="{path}"><b>{number}</b><div><span class="tag">{c.heading}　/　{step}</span><h3>{c.name}</h3><p>{c.intro}</p></div>
 <img src="{asset}" alt="" loading="lazy"><span>↗</span></a>"""
-        md.extend([f'### {idx+1:02}　[{c.heading} · {c.name}]({BASE}{path})','',c.intro,''])
+        md.extend([f'### {number}　[{c.heading} · {c.name}]({BASE}{path})','',c.intro,''])
         cards = ''
         for i,v in enumerate(c.entries,1):
             b = books[v.book-1]
@@ -43,14 +52,17 @@ def render(page, books, local, root, dial):
         back = f'{prev.slug}.html' if prev else 'index.html#time'
         onward = f'{nxt.slug}.html' if nxt else 'library.html'
         dest = nxt.name if nxt else 'Open the manuscript library'
+        if companion:
+            back, onward, dest = 'index.html#time', 'manthan.html', 'Read the churning'
         chapters = ''.join(f'<a href="{k.slug}.html" {"aria-current=page" if k==c else ""}>{j:02} {STEPS[j-1]}</a>' for j,k in enumerate(ORDER,1))
-        page(path,c.name,f"""<div class="wrap book"><div class="chapnav">{chapters}</div>
-<section class="bookhead"><span class="tag">Chapter {idx+1:02} of 06　/　{c.heading}</span><h1>{c.name}</h1><p>{c.intro}</p></section>
+        page(path,c.name,f"""<div class="wrap book"><details class="contents"><summary>{number}　{step}　 ·　 All chapters ＋</summary><div class="chapnav">{chapters}</div></details>
+<a class="song" href="dashavatara.html">दशावतार　/　Ten forms ↗</a>
+<section class="bookhead"><span class="tag">{marker}　/　{c.heading}</span><h1>{c.name}</h1><p>{c.intro}</p></section>
 <div class="switch"><span>Editorial readings · select a leaf to inspect it</span><label><input type="checkbox"> हिन्दी पहले</label></div>
 {cards}<section class="bridge"><span class="tag">Between chapters</span><p>{c.boundary}</p>
 <div class="row"><a href="{back}">← Back</a><a class="btn" href="{onward}">{dest}　→</a></div></section></div>""")
     md.extend(['## How to read the evidence','',
-      'The opening hymns offer different accounts. Their order here is a reading choice. The manuscript proves that a passage appears in a copy. It cannot by itself establish an event’s historical date. This selection still lacks a continuous account of the yugas, the post-war period and later history.','',
+      'The opening hymns offer different accounts. Their order here is a reading choice. The manuscript proves that a passage appears in a copy. It cannot by itself establish an event’s historical date. The sequence follows selected manvantaras, then a royal lineage. The hymn is a parallel reading. Many generations, the full yuga narratives and much of the post-war period remain to be covered.','',
       '[Source policy](SOURCES.md) · [Twelve-volume plan]('+BASE+'library.html#volumes) · [Advaita and other schools]('+BASE+'library.html#philosophy)','',
       '## Build locally','',
       'Use Python 3.10 or later. Run `python build.py`, `python catalogue.py --guide` and `python verify.py`. Open `docs/index.html`. The linked library records and uncached images need internet access.','',
@@ -63,9 +75,10 @@ def render(page, books, local, root, dial):
 <a class="btn" href="srishti.html">Begin with creation　→</a><a class="under" href="#time">All chapters</a></div>
 <figure class="art">{dial()}<a href="srishti.html"><img src="{front}" alt="The Nāsadīya hymn, handwritten with red accents"></a>
 <figcaption class="tag">Ṛgveda 10.129　/　118v–119r　·　Item 48</figcaption></figure></div>
-<div class="bar"><span><b>06</b> chapters</span><span><b>{count}</b> readings</span><span><b>03</b> creation hymns</span><span><b>{len(books)}</b> manuscripts in the library</span></div>
+<div class="bar"><span><b>{len(ORDER):02}</b> chapters</span><span><b>{count}</b> readings</span><span><b>03</b> creation hymns</span><span><b>{len(books)}</b> manuscripts in the library</span></div>
 <section id="time"><span class="tag">The reading order　/　कथा क्रम</span><h2>From the first question to today</h2>
-<p class="lede">Start with three accounts of creation. Follow the Gītā’s cycles of time, then Rāma and Arjuna. The final chapter follows the texts into the present. The order follows the stories. It leaves gaps where the sources do.</p>
+<p class="lede">Start with three accounts of creation. Follow Brahmā’s lotus to the first Manu, the churning under the sixth and the family of the seventh. From there the road leads to Ayodhyā and Kurukṣetra.</p>
+<div class="thread"><a href="manu.html">01 · Svāyambhuva</a><a href="manthan.html">06 · Cākṣuṣa</a><a href="matsya.html">07 · Vaivasvata</a><a href="dashavatara.html">✦ Daśāvatāra ↗</a></div><p class="tag">Manu numbers above　 /　 Chapters below</p>
 {menu}</section></div>
 <section class="light" id="sources"><div class="wrap"><span class="tag">Beyond the story</span><h2>Check the words yourself</h2>
 <p>Each reading links to the handwritten page. The short Sanskrit excerpts use normalized spelling and omit Vedic pitch marks. English and Hindi retellings await independent review. A manuscript can show what a text says. Dating a historical event requires separate evidence.</p>
@@ -99,5 +112,6 @@ STYLE = """
 .scene strong{color:var(--gold)}.scene figcaption a{text-decoration:underline;text-underline-offset:4px}
 .bridge{border-top:1px solid var(--line)}.bridge p{margin:20px 0 36px}
 @media(max-width:800px){.scene{grid-template-columns:1fr;gap:27px;padding:42px 0}.chapter{grid-template-columns:11% 1fr;align-items:start}.chapter img,.chapter>span,.switch>span{display:none}.bookhead{padding:25px 0}.chapnav{display:grid;grid-template-columns:1fr 1fr;gap:12px}.chapter p{font-size:16px}.scene img{max-height:none}.bar{flex-wrap:wrap}.bar span{width:45%}.chapter .tag{letter-spacing:1px}}
+.thread,.contents .chapnav{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:1em;padding:22px 0}.thread a,.contents summary,.song{color:var(--gold);font:15px/1.6 Georgia,serif;cursor:pointer}.thread a{border-top:1px solid #987644;padding:16px 0}.thread a:hover,.song:hover{color:white}.contents{padding:22px 0 12px}.song{display:inline-block;margin-bottom:14px}.contents .chapnav a{padding:7px 0}
 @supports(animation-timeline:view()){.scene,.chapter{animation:reveal ease-out both;animation-timeline:view();animation-range:entry 0% entry 25%}}
 """

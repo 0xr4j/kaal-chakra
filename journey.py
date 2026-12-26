@@ -105,5 +105,5 @@ Chapter('kaala','काल','When worlds return',
       'सम्भवामि युगे युगे',
       'Kṛṣṇa connects his appearance to the decline of dharma and the rise of adharma. He names three purposes — protecting the good, destroying wrongdoers and establishing dharma. These verses give a reason for recurring appearances. They do not supply a dated list of incarnations.',
       'धर्म की हानि और अधर्म की वृद्धि होने पर कृष्ण अपने प्रकट होने का कारण बताते हैं — साधुओं की रक्षा, दुष्कर्म करने वालों का विनाश और धर्म की स्थापना। यहाँ युग-युग में प्रकट होने का उद्देश्य दिया है।'),
-    ],'The account of Manu leads to the name Ikṣvāku. The Rāmāyaṇa introduces Rāma through that same lineage. The intervening generations and a full four-yuga chronology remain open.'),
+    ],'Which Manu taught Ikṣvāku? The Bhāgavata counts several Manus. To see where each belongs, return first to the lotus on which Brahmā appears.'),
 ]
