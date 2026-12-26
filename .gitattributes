@@ -1,0 +1,4 @@
+*.html linguist-generated=true
+library.css linguist-generated=true
+CATALOGUE.md linguist-generated=true
+*.jpg binary
