@@ -1,5 +1,7 @@
 # कालचक्र　·　Kaal Chakra
 
+[**Open the live reader**](https://0xr4j.github.io/kaal-chakra/)　·　[Timeline](https://0xr4j.github.io/kaal-chakra/#time)　·　[Twelve volumes](https://0xr4j.github.io/kaal-chakra/#volumes)
+
 **A manuscript library of Hindu traditions**　/　Project author [Raj Jha](https://github.com/0xr4j)
 
 [Browse 44 manuscripts](CATALOGUE.md)　·　[Dated copies](CATALOGUE.md#dated-copies)　·　[Source policy](SOURCES.md)
@@ -18,7 +20,7 @@ Open a manuscript, find its shelfmark and follow the folio back to the library t
 
 Find the words on the [upper leaf, line 7](plates/0239fa37-ebef-4a2d-8149-67142f52a426.jpg) of the [1805 Vedāntaparibhāṣā](https://digitalcollections.library.upenn.edu/items/b019afec-e971-46a7-ad6d-289fe297ffb2). Now turn to [Tattvasamāsa, lower leaf, line 6](plates/994f6cb1-cc47-4a29-8b24-99947691175b.jpg). One passage defines a means of knowledge. The other counts how many there are.
 
-This is a normalized draft reading. The Hindi and English are editorial translations. Seven such excerpts are available. Independent manuscript review is pending.
+This is a normalized draft reading. The Hindi and English are editorial translations. Ten such excerpts are available. The [first five verses to Agni](https://0xr4j.github.io/kaal-chakra/ms-01.html#agni) expand the first reading on folio 1v. Independent manuscript review is pending.
 
 ## Enter the library
 
