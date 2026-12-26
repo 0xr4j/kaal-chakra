@@ -75,6 +75,15 @@ The order below follows the reading path, from Vedic material to philosophical a
 | 42 | [Bhāgavata Purāṇa](https://digitalcollections.library.upenn.edu/items/b2ed2685-3882-45e5-aca2-363d5c616621) | Sanskrit | NCEB_MSS_02797 | 476 | [p. 2](docs/plates/6f42fbc5-70b5-4c88-9635-7723d5b1fa29.jpg) |
 | 43 | [Devīmāhātmya, circa 1700-1850](https://digitalcollections.library.upenn.edu/items/02ea1546-8269-4e84-8e58-72868943505a) | Sanskrit | Ms. Coll. 390 Item 368 | 108 | [13v (=1v)-14r (=2r)](docs/plates/e5c2ea6d-173b-4479-b67b-a9d32598b19b.jpg) |
 | 44 | [Yoginī Tantra](https://digitalcollections.library.upenn.edu/items/41e4edc0-3568-4ef3-8faf-3f3b38c4ed04) | Sanskrit | NCEB_MSS_02888 | 8 | [p. 2](docs/plates/fe985b7d-7fda-4ffe-ac5b-b0c199034aff.jpg) |
+| 46 | [[Bhāgavatapurāṇa. Aṣṭamaskandha], [18--]](https://digitalcollections.library.upenn.edu/items/c5fd547d-573e-4272-949b-918e45287c5c) | Sanskrit | Ms. Coll. 390 Item 2378 | 59 | [1v-2r](docs/plates/f9a4ff25-3a4e-4997-8198-d4cc237ad58a.jpg) |
+| 47 | [[Bhāgavatapurāṇa. 3. skandha], [18--]](https://digitalcollections.library.upenn.edu/items/a05d3478-12cd-4d03-96df-c7d0beebb4e7) | Sanskrit | Ms. Coll. 390 Item 2617 | 119 | [1v-2r](docs/plates/3e0b5554-3639-4e12-a6c4-9fa19e536baa.jpg) |
+| 48 | [[Bhāgavatapurāṇa. 9. skandha], [18--]](https://digitalcollections.library.upenn.edu/items/e004d3f5-a071-46e3-a485-544172837907) | Sanskrit | Ms. Coll. 390 Item 2625 | 53 | [(i verso)-1r](docs/plates/b0c53609-fe31-4d3b-84bd-dd1cac7063ed.jpg) |
+| 49 | [[Bhāgavatapurāṇa. 1. skandha], [18--]](https://digitalcollections.library.upenn.edu/items/2690cc8e-a74a-4b7e-89a8-18474af7d768) | Sanskrit | Ms. Coll. 390 Item 2374 | 75 | [1v-2r](docs/plates/c084ed76-64b0-4261-a56a-ac664aef60b7.jpg) |
+## Devotional poetry
+
+| № | Library record | Language | Shelfmark | Scans | Offline plate |
+|---|---|---|---|---|---|
+| 50 | [Gītagovinda, circa 1700-1850](https://digitalcollections.library.upenn.edu/items/44487492-1c4c-4e95-8810-2e0f9242bad4) | Sanskrit | Ms. Coll. 390 Item 1486 | 14 | [1v-2r](docs/plates/94644a8a-500e-4801-8ed0-fea5f0a6ef20.jpg) |
 
 ## Dated copies
 

@@ -56,6 +56,8 @@ READINGS = {
 }
 
 GUIDES = {
+    46: "Bhāgavata · VIII", 47: "Bhāgavata · III", 48: "Bhāgavata · IX",
+    49: "Bhāgavata · I", 50: "Jayadeva · Gītagovinda",
     1: "Ṛgveda · first aṣṭaka", 2: "Ṛgveda · third aṣṭaka",
     3: "Ṛgveda · commentary", 4: "Sāmaveda lineage · Vedānta",
     5: "Śukla Yajurveda · supplement", 6: "Rudra · commentary",
