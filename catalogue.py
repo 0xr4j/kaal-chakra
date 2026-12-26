@@ -35,7 +35,7 @@ def guide():
         url = b['url']
         scans = b['scans']
         label,asset = scans[reading(b)[0] if reading(b) else 1]
-        lines.append(f"| {n:02} | [{title}]({url}) | {b['language']} | {b['ref']} | {len(scans)} | [{label.replace('[','(').replace(']',')')}]({local(asset)}) |")
+        lines.append(f"| {n:02} | [{title}]({url}) | {b['language']} | {b['ref']} | {len(scans)} | [{label.replace('[','(').replace(']',')')}](docs/{local(asset)}) |")
         date = re.search(r', ([0-9]{4})$',title)
         if date:
             dates.append((date[1],f"[{title.rsplit(',',1)[0]}]({url}) · {b['ref']}"))

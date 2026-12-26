@@ -4,8 +4,8 @@ from html import escape
 from readings import READINGS
 
 VOLUMES = [
-    ('Sṛṣṭi', 'Creation', 'Follow the opening of a creation account from its first line. A source for this chapter is still to be identified.', None),
-    ('Kāla', 'Cycles of time', 'Yugas, kalpas and cosmic intervals. A passage with verifiable units is still needed.', None),
+    ('Sṛṣṭi', 'Creation', 'Read the Nāsadīya hymn across three folio faces.', 'srishti.html'),
+    ('Kāla', 'Cycles of time', 'Day and night in the Bhagavad Gītā.', 'kaala.html'),
     ('Śruti', 'Vedic traditions', 'Begin with the invocation to Agni in the Ṛgveda.', 1),
     ('Brahmavidyā', 'The self and Brahman', 'Read a Māṇḍūkya passage across the boundary between two images.', 9),
     ('Itihāsa', 'The epics', 'Enter the Rāmāyaṇa through an invocation, then visit the Mahābhārata anthology.', 13),
@@ -14,7 +14,7 @@ VOLUMES = [
     ('Darśana', 'Philosophy', 'Compare how Advaita and Sāṃkhya discuss valid knowledge.', 21),
     ('Sādhanā', 'Practice', 'Study the Yoga manuscript beginning partway through the first section.', 37),
     ('Saṃskṛti', 'Art and culture', 'Trace a work on temple design, sculpture or performance to a particular manuscript. Source pending.', None),
-    ('Itihāsa-lekhana', 'Documented history', 'Follow the surviving dated copies, in order, from the first image to the last.', '#time'),
+    ('Itihāsa-lekhana', 'Documented history', 'Follow the surviving dated copies, in order, from the first image to the last.', '#copies'),
     ('Paramparā', 'Living traditions', 'Contemporary practice needs present-day evidence. Manuscripts alone cannot document how every community worships today.', None),
 ]
 
@@ -35,7 +35,7 @@ def path(books, item, local):
 <p lang="sa">{sa}</p><p>{en}</p><a class="under" href="{item(n)}">Read alongside the leaf　→</a></div>
 <figure><a href="{local(asset)}" title="Enlarge scan"><img loading="lazy" width="600" height="480" src="{local(asset)}" alt="{escape(b['ref'])}, {escape(label)}"></a>
 <figcaption class="meta">{escape(b['ref'])}　/　{escape(label)}　·　{where}</figcaption></figure></article>""")
-    return f"""<section id="time" class="wrap"><span class="tag">Chronology　/　Dated copies</span>
+    return f"""<section id="copies" class="wrap"><span class="tag">Dated copies　/　Dated copies</span>
 <h2>Dates of surviving copies</h2><p class="lede">Each year dates a surviving copy. The works may be much older. Only titles with a single catalogue year appear here. Select an image to enlarge it or open the reading for Hindi, transliteration and source notes.</p>
 {''.join(stops)}</section>"""
 
@@ -61,7 +61,7 @@ def sequence(n,books,item):
     i = order.index(n)
     prev = f'<a href="{item(order[i-1])}">← Earlier copy</a>' if i else ''
     nxt = f'<a href="{item(order[i+1])}">Next dated copy →</a>' if i+1<len(order) else ''
-    return f'<div class="controls sequence">{prev}<a href="index.html#time">Chronology　{1+i} / {len(order)}</a>{nxt}</div>'
+    return f'<div class="controls sequence">{prev}<a href="library.html#copies">Dated copies　{1+i} / {len(order)}</a>{nxt}</div>'
 
 
 def gallery(b,plates,local):

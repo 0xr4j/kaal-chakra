@@ -1,3 +1,4 @@
+import reader
 """Generate a static manuscript reader. Requires only Python 3.10+."""
 from pathlib import Path
 from html import escape as esc
@@ -10,8 +11,9 @@ from exhibition import path, vision, sequence, gallery
 from readings import READINGS, GUIDES
 
 ROOT = Path(__file__).resolve().parent
+SITE = ROOT / 'docs'
 books = json.loads((ROOT / 'catalogue.json').read_text(encoding='utf8'))
-plates = {p.stem for p in (ROOT / 'plates').glob('*.jpg')}
+plates = {p.stem for p in (SITE / 'plates').glob('*.jpg')}
 
 
 def local(asset):
@@ -37,11 +39,10 @@ def page(name, title, inner):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} · Kaal Chakra</title><link rel="stylesheet" href="library.css"></head>
 <body><header class="wrap"><nav><a class="brand" href="index.html"><span lang="sa">कालचक्र</span> Kaal Chakra</a>
-<div><a href="index.html#time">Timeline</a><a href="index.html#volumes">Volumes</a><a href="index.html#read">Readings</a><a href="index.html#philosophy">Philosophy</a>
-<a href="index.html#archive">Manuscripts</a></div></nav></header>
+<div><a href="index.html#time">Chapters</a><a href="library.html#philosophy">Philosophy</a><a href="library.html#archive">Manuscripts</a><a href="library.html#volumes">Volumes</a></div></nav></header>
 <main>{inner}</main><footer class="wrap"><a href="https://github.com/0xr4j/kaal-chakra">Kaal Chakra　/　Raj Jha</a>
 <a href="index.html#sources">Sources &amp; method</a><a href="#">Back to top ↑</a></footer></body></html>"""
-    (ROOT / name).write_text(doc, encoding='utf8')
+    (SITE / name).write_text(doc, encoding='utf8')
 
 
 def card(n, headline=None):
@@ -55,7 +56,7 @@ def card(n, headline=None):
 
 def home():
     total = sum(len(b['scans']) for b in books)
-    featured = {26:'A shared invocation', 32:'Where does absence belong?', 35:'Counting the principles', 21:'What counts as knowledge?', 9:'This self is Brahman', 34:'Three kinds of suffering',
+    featured = {45:'Who knows the beginning?',26:'A shared invocation', 32:'Where does absence belong?', 35:'Counting the principles', 21:'What counts as knowledge?', 9:'This self is Brahman', 34:'Three kinds of suffering',
                 1:'The first words to Agni', 13:'Before the story of Rāma', 18:'What weapons cannot cut', 29:'A salutation to Vyāsa'}
     routes = [(21,'Advaita Vedānta','Vedāntaparibhāṣā'),(29,'Madhva','Dvādaśastotra'),
               (31,'Nyāya','Nyāẏa Sūtra'),(33,'Vaiśeṣika','Vaiśeṣikasūtra'),
@@ -66,24 +67,20 @@ def home():
         ids = [n for n,b in enumerate(books,1) if b['group']==g]
         groups += f'<details open><summary>{esc(g)}<small>{len(ids):02} items</small></summary><div class="grid">'
         groups += ''.join(card(n) for n in ids) + '</div></details>'
-    page('index.html','Manuscript library',f"""
-<div class="wrap"><div class="hero"><div class="intro"><span class="tag">An archive of Hindu manuscripts</span>
-<h1>Kaal<br><em>Chakra</em></h1><p>Read the words in the hand that preserved them.</p>
-<a class="btn" href="#time">Begin in 1658　→</a><a class="under" href="ms-01.html#agni">Read the hymn</a></div>
-<figure class="art">{dial()}<a href="{item(1)}"><img src="{local(books[0]['scans'][1][1])}" alt="Two handwritten leaves of the Ṛgveda with red accents"></a>
-<figcaption class="tag">Ṛgveda　·　1658　/　Penn Libraries　·　Item 54</figcaption></figure></div>
-<div class="bar"><span><b>{len(books)}</b> manuscripts</span><span><b>{total:,}</b> indexed scans</span>
-<span><b>{len(plates)}</b> offline plates</span><span><b>{len(READINGS)}</b> short readings</span></div>
-</div>{path(books,item,local)}{vision(item)}<div class="wrap"><section id="read"><span class="tag">01　/　Read beside the leaf</span><h2>Ten lines of inquiry</h2>
+    page('library.html','Manuscript library',f"""
+<div class="wrap"><section class="bookhead"><span class="tag">Research library　/　ग्रन्थालय</span>
+<h1>Behind the stories</h1><p>{len(books)} manuscripts · {total:,} scans · {len(plates)} offline plates</p>
+<a class="under" href="#archive">Catalogue</a>　<a class="under" href="#copies">Dated copies</a>　<a class="under" href="index.html#time">Return to the story</a></section></div>
+{vision(item)}<div class="wrap"><section id="read"><span class="tag">01　/　Read beside the leaf</span><h2>Read beside the leaf</h2>
 <div class="grid">{''.join(card(n,t) for n,t in featured.items())}</div></section></div>
 <section class="light" id="philosophy"><div class="wrap"><span class="tag">02　/　दर्शन</span>
 <h2>Schools of thought</h2><p>How do we know something is true? Begin with a definition in Advaita Vedānta, then compare the numbered list in the Sāṃkhya manuscript. Each link opens a particular copy.</p>
 <div class="routes">{''.join(f'<a href="{item(n)}">{a}<small>{b}　↗</small></a>' for n,a,b in routes)}</div></div></section>
 <section class="wrap" id="archive"><span class="tag">03　/　The catalogue</span><h2>Manuscripts</h2>
 <p class="meta">Browse by tradition. Dates refer to copies. The order is thematic. A manuscript may preserve only part of a work.</p><br>{groups}</section>
-<section class="light" id="sources"><div class="wrap"><span class="tag">04　/　Evidence</span><h2>Start with the leaf.</h2>
+{path(books,item,local)}<section class="light" id="sources"><div class="wrap"><span class="tag">04　/　Evidence</span><h2>Start with the leaf.</h2>
 <p>Each record follows a Penn Libraries image sequence. Its title, date and shelfmark identify the copy. Some records belong to the Jatindra Mohan Bhattacharjee Collection in Kolkata. A surviving copy may be centuries removed from composition.</p><br>
-<p>Ten readings include editorial transcriptions and translations. The Ṛgveda reading expands into five verses. These drafts await independent checking. The other entries give you the images directly. Unshaded scan links require internet access.</p><br>
+<p>Eleven catalogue entries include editorial transcriptions and translations. The Ṛgveda reading expands into five verses. These drafts await independent checking. The other entries give you the images directly. Unshaded scan links require internet access.</p><br>
 <a class="under" href="https://github.com/0xr4j/kaal-chakra/blob/main/SOURCES.md">Read the source policy ↗</a></div></section>""")
 
 
@@ -117,7 +114,8 @@ if __name__ == '__main__':
     assert len({b['url'] for b in books}) == len(books)
     assert plates == {u for b in books for _,u in b['scans'] if u in plates}
     assert sum(bool(reading(b)) for b in books) == len(READINGS)
-    (ROOT / 'library.css').write_text(STYLE+MOTION,encoding='utf8')
+    (SITE / 'library.css').write_text(STYLE+MOTION+reader.STYLE,encoding='utf8')
+    reader.render(page,books,local,ROOT,dial)
     home()
     for n,b in enumerate(books,1):
         record(n,b)

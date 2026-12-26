@@ -2,8 +2,10 @@
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
-from build import ROOT, books, item, picture, local, plates, reading
+from build import SITE as ROOT, books, item, picture, local, plates, reading
 from catalogue import matches
+from reader import ORDER
+import re
 
 
 class Links(HTMLParser):
@@ -36,7 +38,7 @@ for page,links in pages.items():
             assert url.fragment in pages[dest].ids,(page,link)
 for n,b in enumerate(books,1):
     links = pages[item(n)].urls
-    assert item(n) in pages['index.html'].urls
+    assert item(n) in pages['library.html'].urls
     assert b['url'] in links
     assert b['url'].startswith('https://digitalcollections.library.upenn.edu/items/')
     assert all(picture(asset) in links for _,asset in b['scans'])
@@ -46,4 +48,15 @@ for asset in plates:
     data = (ROOT/local(asset)).read_bytes()
     assert data.startswith(bytes.fromhex('ffd8')) and data.endswith(bytes.fromhex('ffd9'))
 assert list(matches('advaita')) and list(matches('प्रमाणम्'))
+for chapter in ORDER:
+    filename = chapter.slug+'.html'
+    assert filename in pages['index.html'].urls
+    for i,v in enumerate(chapter.entries,1):
+        b = books[v.book-1]
+        uid = b['scans'][v.scan][1]
+        assert uid in plates and local(uid) in pages[filename].urls
+        assert f'p{i}' in pages[filename].ids and b['url'] in pages[filename].urls
+for md in ('README.md','CATALOGUE.md'):
+    for target in re.findall(r'\]\((docs/plates/[^)]+)\)', (ROOT.parent/md).read_text(encoding='utf8')):
+        assert (ROOT.parent/target).is_file(), target
 print(len(pages),'pages,',sum(len(b['scans']) for b in books),'indexed scans,',len(plates),'JPEGs checked offline.')
