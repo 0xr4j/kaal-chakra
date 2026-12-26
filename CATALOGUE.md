@@ -14,6 +14,7 @@ The order below follows the reading path, from Vedic material to philosophical a
 | 06 | [Rudrabhāṣya, circa 1700-1850](https://digitalcollections.library.upenn.edu/items/dd962fd2-3f01-471c-b10b-9d6eb2c64067) | Sanskrit | Ms. Coll. 390 Item 2013 | 17 | [1v-2r](plates/7e443f10-1af8-4aa8-92ee-618510881904.jpg) |
 | 07 | [Sahasraśo ye rudra, circa 1700-1850](https://digitalcollections.library.upenn.edu/items/119c2743-3dfd-4ec2-b486-e50df86d13ef) | Sanskrit | Ms. Coll. 390 Item 2028 | 24 | [2v (=1v)-3r (=2r)](plates/3e2fede1-9b11-4521-a8eb-06d5a08e7195.jpg) |
 | 08 | [Kuntāpādhyāya, circa 1700-1850](https://digitalcollections.library.upenn.edu/items/c71f0b3d-7ec2-4231-966c-5530e800b589) | Sanskrit | Ms. Coll. 390 Item 86 | 4 | [1v-2r](plates/bcbe02db-a720-4c9d-9bfe-f62d4e65898a.jpg) |
+| 45 | [R̥gvedasamhitāṣṭaka 8, 1710](https://digitalcollections.library.upenn.edu/items/9038cf0a-be27-4107-89f8-83e1847b2309) | Sanskrit | Ms. Coll. 390 Item 48 | 159 | [118v-119r](plates/dfa3b8f3-c24f-4fb2-8cd6-5eeac278cbb2.jpg) |
 ## Upaniṣads
 
 | № | Library record | Language | Shelfmark | Scans | Offline plate |
@@ -80,6 +81,7 @@ The order below follows the reading path, from Vedic material to philosophical a
 Only records with a single year at the end of the library title appear below. Ranges and undated copies remain in the tables above. This is a chronology of copies, not a proposed date of composition.
 
 - **1658** · [R̥gveda](https://digitalcollections.library.upenn.edu/items/17e62b08-9695-4d46-bd52-1535bf8ceb4c) · Ms. Coll. 390 Item 54
+- **1710** · [R̥gvedasamhitāṣṭaka 8](https://digitalcollections.library.upenn.edu/items/9038cf0a-be27-4107-89f8-83e1847b2309) · Ms. Coll. 390 Item 48
 - **1754** · [Śāstrasiddhāntaleśasaṃgraha](https://digitalcollections.library.upenn.edu/items/7fb82865-b2ad-453e-addd-ab7e58e30bdd) · Ms. Coll. 390 Item 826
 - **1783** · [Tarkasaṃgraha](https://digitalcollections.library.upenn.edu/items/daa67eac-f63d-4179-8bdd-c6b48b5c7da4) · Ms. Coll. 390 Item 615
 - **1786** · [Māṇḍūkyopaniṣad](https://digitalcollections.library.upenn.edu/items/f13c7ada-9269-4fcb-b0c0-b158b05bfc9e) · Ms. Coll. 390 Item 1191

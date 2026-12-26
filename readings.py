@@ -2,6 +2,10 @@
 
 # canvas, location, Sanskrit, IAST, Hindi, English, editorial observation
 READINGS = {
+    "48": (118, "Upper leaf · line 2 after the double stroke",
+           "नासदासीन्नो सदासीत्", "nāsad āsīn no sad āsīt",
+           "न असत् था, न सत् था।", "There was neither non-being nor being.",
+           "Ṛgveda 10.129 begins partway through this line. Follow the hymn onto the lower leaf and then the first line of the next scan. Pitch marks are omitted in this normalized excerpt."),
     "826": (1, "Upper leaf · first line, after the opening double stroke",
             "श्रीगणेशाय नमः", "śrīgaṇeśāya namaḥ",
             "श्रीगणेश को नमन।", "Homage to Śrī Gaṇeśa.",

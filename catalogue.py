@@ -25,7 +25,8 @@ def guide():
              'The order below follows the reading path, from Vedic material to philosophical and devotional works. A fragment counts as one witness. The scan totals include covers and blank leaves.','']
     group = None
     dates = []
-    for n,b in matches(''):
+    groups = list(dict.fromkeys(b['group'] for b in books))
+    for n,b in sorted(matches(''),key=lambda pair: groups.index(pair[1]['group'])):
         if group != b['group']:
             group = b['group']
             lines += ['## '+group,'','| № | Library record | Language | Shelfmark | Scans | Offline plate |',

@@ -36,7 +36,7 @@ def path(books, item, local):
 <figure><a href="{local(asset)}" title="Enlarge scan"><img loading="lazy" width="600" height="480" src="{local(asset)}" alt="{escape(b['ref'])}, {escape(label)}"></a>
 <figcaption class="meta">{escape(b['ref'])}　/　{escape(label)}　·　{where}</figcaption></figure></article>""")
     return f"""<section id="time" class="wrap"><span class="tag">Chronology　/　Dated copies</span>
-<h2>Eight manuscripts across 223 years</h2><p class="lede">Each year dates a surviving copy. The works may be much older. Only titles with a single catalogue year appear here. Select an image to enlarge it or open the reading for Hindi, transliteration and source notes.</p>
+<h2>Dates of surviving copies</h2><p class="lede">Each year dates a surviving copy. The works may be much older. Only titles with a single catalogue year appear here. Select an image to enlarge it or open the reading for Hindi, transliteration and source notes.</p>
 {''.join(stops)}</section>"""
 
 
