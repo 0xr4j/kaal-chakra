@@ -79,11 +79,17 @@ The order below follows the reading path, from Vedic material to philosophical a
 | 47 | [[Bhāgavatapurāṇa. 3. skandha], [18--]](https://digitalcollections.library.upenn.edu/items/a05d3478-12cd-4d03-96df-c7d0beebb4e7) | Sanskrit | Ms. Coll. 390 Item 2617 | 119 | [1v-2r](docs/plates/3e0b5554-3639-4e12-a6c4-9fa19e536baa.jpg) |
 | 48 | [[Bhāgavatapurāṇa. 9. skandha], [18--]](https://digitalcollections.library.upenn.edu/items/e004d3f5-a071-46e3-a485-544172837907) | Sanskrit | Ms. Coll. 390 Item 2625 | 53 | [(i verso)-1r](docs/plates/b0c53609-fe31-4d3b-84bd-dd1cac7063ed.jpg) |
 | 49 | [[Bhāgavatapurāṇa. 1. skandha], [18--]](https://digitalcollections.library.upenn.edu/items/2690cc8e-a74a-4b7e-89a8-18474af7d768) | Sanskrit | Ms. Coll. 390 Item 2374 | 75 | [1v-2r](docs/plates/c084ed76-64b0-4261-a56a-ac664aef60b7.jpg) |
+| 51 | [[Bhāgavatapurāṇa], 1829](https://digitalcollections.library.upenn.edu/items/64876d0e-c05a-43a6-b98a-3dc874895edc) | Sanskrit | Ms. Coll. 390 Item 2669 | 1002 | [22v (=240v)-23r (=241r)](docs/plates/2467f69d-dc5e-44aa-bbb3-3a01d8948b9c.jpg) |
 ## Devotional poetry
 
 | № | Library record | Language | Shelfmark | Scans | Offline plate |
 |---|---|---|---|---|---|
 | 50 | [Gītagovinda, circa 1700-1850](https://digitalcollections.library.upenn.edu/items/44487492-1c4c-4e95-8810-2e0f9242bad4) | Sanskrit | Ms. Coll. 390 Item 1486 | 14 | [1v-2r](docs/plates/94644a8a-500e-4801-8ed0-fea5f0a6ef20.jpg) |
+## Sanskrit poetry
+
+| № | Library record | Language | Shelfmark | Scans | Offline plate |
+|---|---|---|---|---|---|
+| 52 | [Kumārasambhava. Sarga 1-17, 1789](https://digitalcollections.library.upenn.edu/items/e29b2615-1d68-4d3f-af9d-76e8934f41ed) | Sanskrit | Ms. Coll. 390 Item 1518 | 50 | [15v-16r](docs/plates/fc8c0038-dc18-4d79-b80a-bb316f4a8b79.jpg) |
 
 ## Dated copies
 
@@ -94,7 +100,9 @@ Only records with a single year at the end of the library title appear below. Ra
 - **1754** · [Śāstrasiddhāntaleśasaṃgraha](https://digitalcollections.library.upenn.edu/items/7fb82865-b2ad-453e-addd-ab7e58e30bdd) · Ms. Coll. 390 Item 826
 - **1783** · [Tarkasaṃgraha](https://digitalcollections.library.upenn.edu/items/daa67eac-f63d-4179-8bdd-c6b48b5c7da4) · Ms. Coll. 390 Item 615
 - **1786** · [Māṇḍūkyopaniṣad](https://digitalcollections.library.upenn.edu/items/f13c7ada-9269-4fcb-b0c0-b158b05bfc9e) · Ms. Coll. 390 Item 1191
+- **1789** · [Kumārasambhava. Sarga 1-17](https://digitalcollections.library.upenn.edu/items/e29b2615-1d68-4d3f-af9d-76e8934f41ed) · Ms. Coll. 390 Item 1518
 - **1800** · [Samāsasāṃkhyasūtravṛtti](https://digitalcollections.library.upenn.edu/items/92d07bbe-f33a-4951-836d-53170912dba6) · Ms. Coll. 390 Item 1920
 - **1805** · [Bhagavadgītā](https://digitalcollections.library.upenn.edu/items/c908833a-b9fd-4aef-a0e7-a4fedd915338) · Ms. Coll. 390 Item 2200
 - **1805** · [Vedāntaparibhāṣā](https://digitalcollections.library.upenn.edu/items/b019afec-e971-46a7-ad6d-289fe297ffb2) · Ms. Coll. 390 Item 817
+- **1829** · [[Bhāgavatapurāṇa]](https://digitalcollections.library.upenn.edu/items/64876d0e-c05a-43a6-b98a-3dc874895edc) · Ms. Coll. 390 Item 2669
 - **1881** · [Tattvasamāsa](https://digitalcollections.library.upenn.edu/items/675cada1-7947-4c55-949d-73f4939858fe) · Ms. Coll. 390 Item 1929

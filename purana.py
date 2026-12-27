@@ -3,9 +3,12 @@ from journey import Chapter, P
 
 
 def verse(title, ref, leaf, words, english, hindi):
-    book = {'1':49, '3':47, '8':46, '9':48}[ref.split('.')[0]]
+    book = {'1':49, '3':47, '4':51, '7':51, '8':46, '9':48}[ref.split('.')[0]]
     upper = leaf.endswith('v')
     scan = int(leaf[:-1]) - (not upper) + (book == 48)
+    # Penn restarts foliation at each skandha in Item 2669.
+    if book == 51:
+        scan += {'4':218, '7':432}[ref.split('.')[0]]
     position = 'upper' if upper else 'lower'
     return P(title, 'Bhāgavata Purāṇa '+ref, book, scan,
              f'{leaf} · {position} leaf, main text', words, english, hindi)
@@ -48,8 +51,8 @@ ORIGINS = [
  'The search reaches the submerged earth. Varāha lifts her on his tusks and rises. The animal features have carried the action all the way from the search by smell to the means of lifting the earth.',
  'वराह जल के नीचे पृथ्वी तक पहुँचते हैं। वे उसे दाढ़ों के सिरे पर उठाकर ऊपर आते हैं। पहले गन्ध से खोजने और फिर दाढ़ों से उठाने में वराह रूप का अर्थ खुलता है।')
  ],'The next Manu is a successor. To follow the story beyond this family we need a measure larger than a human generation.'),
- Chapter('manvantara','मन्वन्तर','Six Manus before the flood',
- 'A yuga, a Manu’s reign and a day of Brahmā describe different spans. Follow the changes of Manu, Indra and the sages up to the churning.',[
+ Chapter('manvantara','मन्वन्तर','The first four Manus',
+ 'A yuga, a Manu’s reign and a day of Brahmā describe different spans. Follow the changes of Manu, Indra and the sages to the rescue of Gajendra.',[
  verse('Four ages make one cycle','3.11.18–21','40r','कृतं त्रेता द्वापरं च',
  'Kṛta, Tretā, Dvāpara and Kali form a set. The text counts the intervals on either side of each age too. With those dawns and twilights the whole comes to twelve thousand years of the gods.',
  'कृत, त्रेता, द्वापर और कलि चार युग हैं। प्रत्येक के आरम्भ और अन्त की सन्धियाँ भी गिनी जाती हैं। इनके सहित चारों युगों का कुल मान बारह हज़ार दिव्य वर्ष है।'),
@@ -67,9 +70,6 @@ ORIGINS = [
  'तीसरे मनु उत्तम प्रियव्रत के पुत्र हैं। उनके समय वसिष्ठ के पुत्र सप्तर्षि और सत्यजित इन्द्र बताए गए हैं।'),
  verse('04 · Tāmasa and the elephant','8.1.27–31','3v','तामस',
  'Uttama’s brother Tāmasa is fourth. The account singles out Hari’s rescue of the elephant king from a crocodile. Parīkṣit interrupts the succession to ask how that rescue happened.',
- 'उत्तम के भाई तामस चौथे मनु हैं। उनके प्रसंग में हरि द्वारा गजेन्द्र को ग्राह से बचाने की बात आती है। परीक्षित मनुओं का क्रम रोककर इसी उद्धार की कथा पूछते हैं।'),
- verse('05–06 · Raivata and Cākṣuṣa','8.5.1–10','10v','षष्ठश्च चक्षुषः पुत्रः',
- 'After the elephant story, Śuka returns to Raivata, brother of Tāmasa. In the sixth period, that of Cākṣuṣa, the account names Ajita. The clue to the next story is the mountain he holds on his back while the ocean turns.',
- 'गजेन्द्र कथा के बाद शुक तामस के भाई रैवत का वर्णन करते हैं। छठे मनु चाक्षुष के प्रसंग में अजित का नाम आता है। समुद्र मथते समय वे अपनी पीठ पर पर्वत धारण करते हैं।')
- ],'The sixth period gives the churning its place in this narrative. Now the listener asks how a mountain came to rest on a back.')
+ 'उत्तम के भाई तामस चौथे मनु हैं। उनके प्रसंग में हरि द्वारा गजेन्द्र को ग्राह से बचाने की बात आती है। परीक्षित मनुओं का क्रम रोककर इसी उद्धार की कथा पूछते हैं।')
+ ],'Parīkṣit asks for the full story of the elephant before Śuka goes on to the fifth Manu.')
 ]

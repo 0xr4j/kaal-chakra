@@ -5,11 +5,12 @@ from epics import EPICS
 
 from purana import ORIGINS
 from ocean import OCEAN
+from rescues import GAJENDRA, PARASU
 from lineage import LINEAGE, HYMN
 
-ORDER = CHAPTERS + ORIGINS + OCEAN + LINEAGE + EPICS
+ORDER = CHAPTERS + ORIGINS + [GAJENDRA] + OCEAN + [LINEAGE[0], PARASU, LINEAGE[1]] + EPICS
 BASE = 'https://0xr4j.github.io/kaal-chakra/'
-STEPS = ['Creation', 'Other hymns', 'Cosmic cycles', 'Three names', 'First Manu', 'Manvantaras', 'Churning', 'Matsya', 'Vāmana', 'Solar dynasty', 'Rāma’s journey', 'Arjuna’s choice', 'Transmission']
+STEPS = ['Creation', 'Other hymns', 'Cosmic cycles', 'Three names', 'First Manu', 'Manvantaras', 'Gajendra', 'Churning', 'Matsya', 'Vāmana', 'Paraśurāma', 'Solar dynasty', 'Rāma’s journey', 'Arjuna’s choice', 'Transmission']
 
 
 def render(page, books, local, root, dial):

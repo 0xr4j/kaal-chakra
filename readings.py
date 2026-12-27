@@ -2,6 +2,14 @@
 
 # canvas, location, Sanskrit, IAST, Hindi, English, editorial observation
 READINGS = {
+    "1518": (15, "15v · after the red close of canto five",
+             "अथ विश्वात्मने गौरी", "atha viśvātmane gaurī",
+             "तब गौरी ने विश्वात्मा से…", "Then Gaurī, to the soul of the universe…",
+             "Opening words of Kumārasambhava 6.1. The sentence continues as Gaurī speaks through a friend."),
+    "2669": (240, "22v · Book IV, main text near the centre",
+             "मेनायामिति शुश्रुम", "menāyām iti śuśruma",
+             "हमने सुना है कि मेना के गर्भ में…", "We have heard that in Menā’s womb…",
+             "Bhāgavata 4.7.58 describes Satī’s next birth. The manuscript restarts its leaf numbers for each book."),
     "48": (118, "Upper leaf · line 2 after the double stroke",
            "नासदासीन्नो सदासीत्", "nāsad āsīn no sad āsīt",
            "न असत् था, न सत् था।", "There was neither non-being nor being.",
@@ -56,6 +64,7 @@ READINGS = {
 }
 
 GUIDES = {
+    51: "Bhāgavata · Harabhaṭṭa’s copy", 52: "Kumārasambhava · court poetry",
     46: "Bhāgavata · VIII", 47: "Bhāgavata · III", 48: "Bhāgavata · IX",
     49: "Bhāgavata · I", 50: "Jayadeva · Gītagovinda",
     1: "Ṛgveda · first aṣṭaka", 2: "Ṛgveda · third aṣṭaka",

@@ -23,7 +23,7 @@ LINEAGE = [
  verse('Bali offers himself','8.22.1–4','49v','पदं तृतीयं कुरु शीर्ष्णि मे निजम्',
  'Bali answers by offering his own head. He fears the disgrace of breaking his word more than punishment or the loss of his position. The gift has passed from what the king owns to the king himself.',
  'बलि अपना सिर आगे करते हैं। उन्हें दण्ड या पद छिनने से अधिक भय वचन भंग के अपयश का है। अब दान में राजा की सम्पत्ति के स्थान पर स्वयं राजा हैं।')
- ],'The next branch follows the family of the seventh Manu. The genealogy gives the order of generations. It leaves their exact timing relative to Bali open.'),
+ ],'The next branch follows Jamadagni’s son. The passage gives no exact interval between Bali’s gift and the events in Jamadagni’s family.'),
  Chapter('suryavamsha','सूर्यवंश','The river that reached the ancestors',
  'Return to Vaivasvata’s family. Follow selected generations from Ikṣvāku to Bhagīratha, then from Raghu to the four princes of Ayodhyā.',[
  verse('A daughter is requested','9.1.9–16','2r','श्रद्धा',

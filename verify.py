@@ -48,8 +48,8 @@ for asset in plates:
     data = (ROOT/local(asset)).read_bytes()
     assert data.startswith(bytes.fromhex('ffd8')) and data.endswith(bytes.fromhex('ffd9'))
 assert list(matches('advaita')) and list(matches('प्रमाणम्'))
-assert [c.slug for c in ORDER[3:11]] == [
-    'trimurti','manu','manvantara','manthan','matsya','vamana','suryavamsha','ramayana']
+assert [c.slug for c in ORDER[3:-2]] == [
+    'trimurti','manu','manvantara','gajendra','manthan','matsya','vamana','parashurama','suryavamsha','ramayana']
 assert len([v for v in HYMN.entries if v.book == 50]) == 10
 for chapter in ORDER + [HYMN]:
     filename = chapter.slug+'.html'
@@ -57,8 +57,8 @@ for chapter in ORDER + [HYMN]:
     for i,v in enumerate(chapter.entries,1):
         b = books[v.book-1]
         uid = b['scans'][v.scan][1]
-        if 46 <= v.book <= 49:
-            assert v.lines.split()[0] in b['scans'][v.scan][0].split('-'), v.title
+        if 46 <= v.book <= 49 or v.book in (51,52):
+            assert v.lines.split()[0] in [part.split()[0] for part in b['scans'][v.scan][0].split('-')], v.title
         assert uid in plates and local(uid) in pages[filename].urls
         assert f'p{i}' in pages[filename].ids and b['url'] in pages[filename].urls
 for md in ('README.md','CATALOGUE.md'):
