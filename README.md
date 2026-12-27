@@ -14,7 +14,7 @@ The first Manu’s children lead to parallel family stories. Book VII follows Pr
 
 - Prasūti · daughter of Manu · [दक्ष यज्ञ · सती](https://0xr4j.github.io/kaal-chakra/daksha.html) → [पार्वती · उमा](https://0xr4j.github.io/kaal-chakra/parvati.html)
 - Uttānapāda · son of Manu · [ध्रुव](https://0xr4j.github.io/kaal-chakra/dhruva.html)
-- Hiraṇyakaśipu’s household · [प्रह्लाद](https://0xr4j.github.io/kaal-chakra/prahlada.html) → [नरसिंह](https://0xr4j.github.io/kaal-chakra/narasimha.html)
+- Diti’s sons and grandson · [जय-विजय · हिरण्याक्ष](https://0xr4j.github.io/kaal-chakra/jayavijaya.html) → [प्रह्लाद](https://0xr4j.github.io/kaal-chakra/prahlada.html) → [नरसिंह](https://0xr4j.github.io/kaal-chakra/narasimha.html)
 - Fourth Manu · Tāmasa · [गजेन्द्र मोक्ष](https://0xr4j.github.io/kaal-chakra/gajendra.html)
 - Jamadagni’s household · [परशुराम](https://0xr4j.github.io/kaal-chakra/parashurama.html)
 
@@ -136,9 +136,26 @@ Uttānapāda’s branch · Dhruva wants to sit on his father’s lap. By the tim
 - [One killer, many victims](https://0xr4j.github.io/kaal-chakra/dhruva.html#p10) — Bhāgavata Purāṇa 4.11.6–10 · [scan](docs/plates/b772c503-88dd-42f0-a466-93fdeefe6f40.jpg)
 - [Where is his mother?](https://0xr4j.github.io/kaal-chakra/dhruva.html#p11) — Bhāgavata Purāṇa 4.12.29–35 · [scan](docs/plates/7c0037ac-a80b-43f2-a4c9-cae3740dfc43.jpg)
 
-We now leave Uttānapāda’s descendants. Book VII tells Prahlāda’s childhood in a different family. The order between the two boys is a reading choice.
+We now leave Uttānapāda’s descendants. We return to Varāha through the story of Diti’s sons. This branch explains Prahlāda’s family background. The manuscripts do not give a shared date for Dhruva and Prahlāda.
 
-### 09　[प्रह्लाद · A lesson learned before birth](https://0xr4j.github.io/kaal-chakra/prahlada.html)
+### 09　[जय-विजय · हिरण्याक्ष · The seventh gate](https://0xr4j.github.io/kaal-chakra/jayavijaya.html)
+
+A return to the time of Varāha · How did two attendants of Viṣṇu become his enemies? The four Kumāras from Brahmā’s household come to a gate that has never barred their way before.
+
+- [Six doors open](https://0xr4j.github.io/kaal-chakra/jayavijaya.html#p1) — Bhāgavata Purāṇa 3.15.26–29 · [scan](docs/plates/14b23113-5f23-4a61-a200-f4cd80b2be24.jpg)
+- [What could there be to fear here?](https://0xr4j.github.io/kaal-chakra/jayavijaya.html#p2) — Bhāgavata Purāṇa 3.15.30–32 · [scan](docs/plates/727d5399-8f86-437f-b696-04880d5d5b5e.jpg)
+- [A single request as they fall](https://0xr4j.github.io/kaal-chakra/jayavijaya.html#p3) — Bhāgavata Purāṇa 3.15.33–36 · [scan](docs/plates/727d5399-8f86-437f-b696-04880d5d5b5e.jpg)
+- [Viṣṇu names the two](https://0xr4j.github.io/kaal-chakra/jayavijaya.html#p4) — Bhāgavata Purāṇa 3.16.1–5 · [scan](docs/plates/a1978d74-7f1a-4498-8781-dd49647c2cca.jpg)
+- [The sons of Diti](https://0xr4j.github.io/kaal-chakra/jayavijaya.html#p5) — Bhāgavata Purāṇa 7.1.40–42 · [scan](docs/plates/249db5cc-27b3-44a0-a323-4d40ede91927.jpg)
+- [Varuṇa redirects a challenge](https://0xr4j.github.io/kaal-chakra/jayavijaya.html#p6) — Bhāgavata Purāṇa 3.17.28–31 · [scan](docs/plates/39d7603e-6a94-405f-a9ad-0393b6284ecd.jpg)
+- [Earth comes first](https://0xr4j.github.io/kaal-chakra/jayavijaya.html#p7) — Bhāgavata Purāṇa 3.18.7–9 · [scan](docs/plates/26ea7b56-869e-4516-95b3-ca5be95fd047.jpg)
+- [The blow that ends the fight](https://0xr4j.github.io/kaal-chakra/jayavijaya.html#p8) — Bhāgavata Purāṇa 3.19.25–28 · [scan](docs/plates/3817dba5-0bc1-4c65-9426-944b9a8ab721.jpg)
+- [A brother hears the news](https://0xr4j.github.io/kaal-chakra/jayavijaya.html#p9) — Bhāgavata Purāṇa 7.2.1–5 · [scan](docs/plates/249db5cc-27b3-44a0-a323-4d40ede91927.jpg)
+- [At Mandara](https://0xr4j.github.io/kaal-chakra/jayavijaya.html#p10) — Bhāgavata Purāṇa 7.3.1–5 · [scan](docs/plates/f3dd8946-4879-423c-858d-a74aab84813b.jpg)
+
+When Brahmā comes, Hiraṇyakaśipu puts his wish into precise conditions. Each will matter when his son points to a power present everywhere.
+
+### 10　[प्रह्लाद · A lesson learned before birth](https://0xr4j.github.io/kaal-chakra/prahlada.html)
 
 The family of Hiraṇyakaśipu · Prahlāda’s teachers cannot work out where he learned devotion to Viṣṇu. His answer takes us back to the time before he was born.
 
@@ -152,12 +169,12 @@ The family of Hiraṇyakaśipu · Prahlāda’s teachers cannot work out where h
 
 The argument moves from the classroom back to the court. The king wants to know whose strength allows his son to disobey him.
 
-### 10　[नरसिंह · Is he in this pillar?](https://0xr4j.github.io/kaal-chakra/narasimha.html)
+### 11　[नरसिंह · Is he in this pillar?](https://0xr4j.github.io/kaal-chakra/narasimha.html)
 
 The court of Hiraṇyakaśipu · The question of where divine power is present becomes a challenge to show it in one particular place.
 
 - [Whose strength?](https://0xr4j.github.io/kaal-chakra/narasimha.html#p1) — Bhāgavata Purāṇa 7.8.7–12 · [scan](docs/plates/c199d46c-fbd0-4ee0-aa8a-574edae1de11.jpg)
-- [A sound without a visible source](https://0xr4j.github.io/kaal-chakra/narasimha.html#p2) — Bhāgavata Purāṇa 7.8.14–17 · [scan](docs/plates/c199d46c-fbd0-4ee0-aa8a-574edae1de11.jpg)
+- [A sound without a visible source](https://0xr4j.github.io/kaal-chakra/narasimha.html#p2) — Bhāgavata Purāṇa 7.8.13–17 · [scan](docs/plates/c199d46c-fbd0-4ee0-aa8a-574edae1de11.jpg)
 - [Neither animal nor man](https://0xr4j.github.io/kaal-chakra/narasimha.html#p3) — Bhāgavata Purāṇa 7.8.18–23 · [scan](docs/plates/f48d04cf-10fd-43db-99b0-1a771a142b6e.jpg)
 - [At the doorway](https://0xr4j.github.io/kaal-chakra/narasimha.html#p4) — Bhāgavata Purāṇa 7.8.24–29 · [scan](docs/plates/f48d04cf-10fd-43db-99b0-1a771a142b6e.jpg)
 - [The smallest person comes forward](https://0xr4j.github.io/kaal-chakra/narasimha.html#p5) — Bhāgavata Purāṇa 7.9.1–3 · [scan](docs/plates/266c2ffc-7a51-48df-bb0a-ccdb5f204a96.jpg)
@@ -167,7 +184,7 @@ The court of Hiraṇyakaśipu · The question of where divine power is present b
 
 Book VII supplied this family story. Book VIII now gives an explicit sequence of Manus. The chapter numbers here mark a reading route across those two accounts.
 
-### 11　[मन्वन्तर · The first four Manus](https://0xr4j.github.io/kaal-chakra/manvantara.html)
+### 12　[मन्वन्तर · The first four Manus](https://0xr4j.github.io/kaal-chakra/manvantara.html)
 
 A yuga, a Manu’s reign and a day of Brahmā describe different spans. Follow the changes of Manu, Indra and the sages to the rescue of Gajendra.
 
@@ -180,7 +197,7 @@ A yuga, a Manu’s reign and a day of Brahmā describe different spans. Follow t
 
 Parīkṣit asks for the full story of the elephant before Śuka goes on to the fifth Manu.
 
-### 12　[गजेन्द्र मोक्ष · The elephant and the lotus](https://0xr4j.github.io/kaal-chakra/gajendra.html)
+### 13　[गजेन्द्र मोक्ष · The elephant and the lotus](https://0xr4j.github.io/kaal-chakra/gajendra.html)
 
 Fourth Manu · Tāmasa. An elephant who keeps a whole herd safe enters a lake where his great strength slowly becomes useless.
 
@@ -194,7 +211,7 @@ Fourth Manu · Tāmasa. An elephant who keeps a whole herd safe enters a lake wh
 
 The story has moved from the fourth Manu through the fifth to the sixth. The next question is how the mountain reached the ocean.
 
-### 13　[समुद्र मन्थन · The churning of the ocean](https://0xr4j.github.io/kaal-chakra/manthan.html)
+### 14　[समुद्र मन्थन · The churning of the ocean](https://0xr4j.github.io/kaal-chakra/manthan.html)
 
 In Cākṣuṣa’s time, enemies agree to work together for amṛta. Before anyone tastes immortality, someone must take the poison.
 
@@ -214,7 +231,7 @@ In Cākṣuṣa’s time, enemies agree to work together for amṛta. Before any
 
 Book I places the fish at the flood of Cākṣuṣa. Book VIII tells the king’s story later, after Vāmana. Here we follow the succession of Manus.
 
-### 14　[मत्स्य · सप्तर्षि · The boat and the seven sages](https://0xr4j.github.io/kaal-chakra/matsya.html)
+### 15　[मत्स्य · सप्तर्षि · The boat and the seven sages](https://0xr4j.github.io/kaal-chakra/matsya.html)
 
 At the passage from the sixth Manu to the seventh, the king who gives a fish shelter finds himself in need of shelter.
 
@@ -228,7 +245,7 @@ At the passage from the sixth Manu to the seventh, the king who gives a fish she
 
 The next verse names Vāmana. We follow him to Bali, then return to the family of Ikṣvāku.
 
-### 15　[वामन · बलि · Where will the third step fall?](https://0xr4j.github.io/kaal-chakra/vamana.html)
+### 16　[वामन · बलि · Where will the third step fall?](https://0xr4j.github.io/kaal-chakra/vamana.html)
 
 Bali, the ally in the churning story, now faces a guest who asks for a gift measured by the length of his own feet.
 
@@ -241,7 +258,7 @@ Bali, the ally in the churning story, now faces a guest who asks for a gift meas
 
 The next branch follows Jamadagni’s son. The passage gives no exact interval between Bali’s gift and the events in Jamadagni’s family.
 
-### 16　[परशुराम · The axe and the cost of vengeance](https://0xr4j.github.io/kaal-chakra/parashurama.html)
+### 17　[परशुराम · The axe and the cost of vengeance](https://0xr4j.github.io/kaal-chakra/parashurama.html)
 
 The family of Jamadagni · Book IX turns from kings to the house of a sage. Here Rāma means the son of Reṇukā. The account opens with the result and then asks what provoked it.
 
@@ -255,7 +272,7 @@ The family of Jamadagni · Book IX turns from kings to the house of a sage. Here
 
 This is a separate family history. Return now to the solar dynasty. Its earlier generations overlap the wider narrative, and the text gives no year aligning the two families.
 
-### 17　[सूर्यवंश · The river that reached the ancestors](https://0xr4j.github.io/kaal-chakra/suryavamsha.html)
+### 18　[सूर्यवंश · The river that reached the ancestors](https://0xr4j.github.io/kaal-chakra/suryavamsha.html)
 
 Return to Vaivasvata’s family. Follow selected generations from Ikṣvāku to Bhagīratha, then from Raghu to the four princes of Ayodhyā.
 
@@ -268,7 +285,7 @@ Return to Vaivasvata’s family. Follow selected generations from Ikṣvāku to 
 
 Here we change books. The Bhāgavata supplied the genealogy. The next manuscript opens the Rāmāyaṇa’s own account.
 
-### 18　[रामायण · From Ayodhyā to Laṅkā and back](https://0xr4j.github.io/kaal-chakra/ramayana.html)
+### 19　[रामायण · From Ayodhyā to Laṅkā and back](https://0xr4j.github.io/kaal-chakra/ramayana.html)
 
 Nārada tells Rāma’s story in miniature. Follow this particular opening summary through the competing claims to a throne, a journey into the forest and the return. Verse numbers here follow the visible numerals in Item 352.
 
@@ -284,7 +301,7 @@ Nārada tells Rāma’s story in miniature. Follow this particular opening summa
 
 This is a selection from the opening summary. There is no continuous genealogy here linking Rāma’s reign to the next epic.
 
-### 19　[कुरुक्षेत्र · The chariot between two armies](https://0xr4j.github.io/kaal-chakra/kurukshetra.html)
+### 20　[कुरुक्षेत्र · The chariot between two armies](https://0xr4j.github.io/kaal-chakra/kurukshetra.html)
 
 The next surviving scene comes from the Bhagavad Gītā. Watch what happens to Arjuna’s eyes, his hands and finally his words. The intervening teachings fill most of the manuscript.
 
@@ -294,7 +311,7 @@ The next surviving scene comes from the Bhagavad Gītā. Watch what happens to A
 
 The rest of the war, its aftermath, the transition into Kali Yuga and the historical centuries still need direct sources. The next page follows the surviving texts to the present.
 
-### 20　[परम्परा · How the words reached us](https://0xr4j.github.io/kaal-chakra/transmission.html)
+### 21　[परम्परा · How the words reached us](https://0xr4j.github.io/kaal-chakra/transmission.html)
 
 Here the evidence changes. We can trace physical copies and the pages we can see today. These examples do not fill the gap between the battlefield and modern life.
 

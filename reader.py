@@ -7,20 +7,21 @@ from purana import ORIGINS
 from ocean import OCEAN
 from rescues import GAJENDRA, PARASU
 from family import DAKSHA, PARVATI
+from gatekeepers import GATE
 from devotion import DHRUVA, PRAHLADA, NARASIMHA
 from lineage import LINEAGE, HYMN
 
 ORDER = CHAPTERS + ORIGINS[:2] + [
-    DAKSHA, PARVATI, DHRUVA, PRAHLADA, NARASIMHA, ORIGINS[2], GAJENDRA
+    DAKSHA, PARVATI, DHRUVA, GATE, PRAHLADA, NARASIMHA, ORIGINS[2], GAJENDRA
 ] + OCEAN + [LINEAGE[0], PARASU, LINEAGE[1]] + EPICS
 BASE = 'https://0xr4j.github.io/kaal-chakra/'
-STEPS = ['Creation', 'Other hymns', 'Cosmic cycles', 'Three names', 'First Manu', 'Dakṣa and Satī', 'Pārvatī', 'Dhruva', 'Prahlāda', 'Narasimha', 'Manvantaras', 'Gajendra', 'Churning', 'Matsya', 'Vāmana', 'Paraśurāma', 'Solar dynasty', 'Rāma’s journey', 'Arjuna’s choice', 'Transmission']
+STEPS = ['Creation', 'Other hymns', 'Cosmic cycles', 'Three names', 'First Manu', 'Dakṣa and Satī', 'Pārvatī', 'Dhruva', 'Jaya and Vijaya', 'Prahlāda', 'Narasimha', 'Manvantaras', 'Gajendra', 'Churning', 'Matsya', 'Vāmana', 'Paraśurāma', 'Solar dynasty', 'Rāma’s journey', 'Arjuna’s choice', 'Transmission']
 
 
 BRANCHES = [
     ('Prasūti · daughter of Manu', [DAKSHA, PARVATI]),
     ('Uttānapāda · son of Manu', [DHRUVA]),
-    ('Hiraṇyakaśipu’s household', [PRAHLADA, NARASIMHA]),
+    ('Diti’s sons and grandson', [GATE, PRAHLADA, NARASIMHA]),
     ('Fourth Manu · Tāmasa', [GAJENDRA]),
     ('Jamadagni’s household', [PARASU]),
 ]

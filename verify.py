@@ -49,7 +49,7 @@ for asset in plates:
     assert data.startswith(bytes.fromhex('ffd8')) and data.endswith(bytes.fromhex('ffd9'))
 assert list(matches('advaita')) and list(matches('प्रमाणम्'))
 assert [c.slug for c in ORDER[3:-2]] == [
-    'trimurti','manu','daksha','parvati','dhruva','prahlada','narasimha',
+    'trimurti','manu','daksha','parvati','dhruva','jayavijaya','prahlada','narasimha',
     'manvantara','gajendra','manthan','matsya','vamana','parashurama','suryavamsha','ramayana']
 assert len([v for v in HYMN.entries if v.book == 50]) == 10
 assert len({c.slug for c in ORDER}) == len(ORDER)
