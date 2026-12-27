@@ -49,8 +49,11 @@ for asset in plates:
     assert data.startswith(bytes.fromhex('ffd8')) and data.endswith(bytes.fromhex('ffd9'))
 assert list(matches('advaita')) and list(matches('प्रमाणम्'))
 assert [c.slug for c in ORDER[3:-2]] == [
-    'trimurti','manu','manvantara','gajendra','manthan','matsya','vamana','parashurama','suryavamsha','ramayana']
+    'trimurti','manu','daksha','parvati','dhruva','prahlada','narasimha',
+    'manvantara','gajendra','manthan','matsya','vamana','parashurama','suryavamsha','ramayana']
 assert len([v for v in HYMN.entries if v.book == 50]) == 10
+assert len({c.slug for c in ORDER}) == len(ORDER)
+assert all(b.slug + '.html' in pages[a.slug + '.html'].urls for a,b in zip(ORDER, ORDER[1:]))
 for chapter in ORDER + [HYMN]:
     filename = chapter.slug+'.html'
     assert filename in pages['index.html'].urls

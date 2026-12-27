@@ -6,20 +6,46 @@ from epics import EPICS
 from purana import ORIGINS
 from ocean import OCEAN
 from rescues import GAJENDRA, PARASU
+from family import DAKSHA, PARVATI
+from devotion import DHRUVA, PRAHLADA, NARASIMHA
 from lineage import LINEAGE, HYMN
 
-ORDER = CHAPTERS + ORIGINS + [GAJENDRA] + OCEAN + [LINEAGE[0], PARASU, LINEAGE[1]] + EPICS
+ORDER = CHAPTERS + ORIGINS[:2] + [
+    DAKSHA, PARVATI, DHRUVA, PRAHLADA, NARASIMHA, ORIGINS[2], GAJENDRA
+] + OCEAN + [LINEAGE[0], PARASU, LINEAGE[1]] + EPICS
 BASE = 'https://0xr4j.github.io/kaal-chakra/'
-STEPS = ['Creation', 'Other hymns', 'Cosmic cycles', 'Three names', 'First Manu', 'Manvantaras', 'Gajendra', 'Churning', 'Matsya', 'Vāmana', 'Paraśurāma', 'Solar dynasty', 'Rāma’s journey', 'Arjuna’s choice', 'Transmission']
+STEPS = ['Creation', 'Other hymns', 'Cosmic cycles', 'Three names', 'First Manu', 'Dakṣa and Satī', 'Pārvatī', 'Dhruva', 'Prahlāda', 'Narasimha', 'Manvantaras', 'Gajendra', 'Churning', 'Matsya', 'Vāmana', 'Paraśurāma', 'Solar dynasty', 'Rāma’s journey', 'Arjuna’s choice', 'Transmission']
+
+
+BRANCHES = [
+    ('Prasūti · daughter of Manu', [DAKSHA, PARVATI]),
+    ('Uttānapāda · son of Manu', [DHRUVA]),
+    ('Hiraṇyakaśipu’s household', [PRAHLADA, NARASIMHA]),
+    ('Fourth Manu · Tāmasa', [GAJENDRA]),
+    ('Jamadagni’s household', [PARASU]),
+]
+
+
+def family_map():
+    lines = []
+    for name, chapters in BRANCHES:
+        links = ' → '.join(f'<a href="{c.slug}.html">{c.heading}</a>' for c in chapters)
+        lines.append(f'<div><span>{name}</span><strong lang="hi">{links}</strong></div>')
+    return '<div class="families">' + ''.join(lines) + '</div>'
 
 
 def render(page, books, local, root, dial):
     count = sum(len(c.entries) for c in ORDER)
     menu = ''
     md = ['# कालचक्र · Kaal Chakra', '', '**[Start at creation]('+BASE+'srishti.html)　·　[Open the website]('+BASE+')　·　[Manuscript library](CATALOGUE.md)**','',
-          'What was there before the first day? Why does Brahmā descend a lotus stem? How does a serpent that turns a mountain come to tow a boat? Follow Hindu sacred narratives from the creation hymns to the epics, then trace the surviving texts to the present.','',
-          '## Read in order','', 'Each chapter links to the photographed leaves. Read in English or Hindi. The short Sanskrit excerpts omit pitch marks and normalize spacing. The readings are editorial drafts.','']
+          'What was there before the first day? Why does Brahmā descend a lotus stem? How does Dhruva’s search for a seat lead to the stars? How does a serpent that turns a mountain come to tow a boat? Follow Hindu sacred narratives from the creation hymns to the epics, then trace the surviving texts to the present.','',
+          '## Read in order','', 'The first Manu’s children lead to parallel family stories. Book VII follows Prahlāda’s family separately. Chapter numbers give the reading order where the texts do not establish a common timeline. Each chapter links to the photographed leaves. Read in English or Hindi. The short Sanskrit excerpts omit pitch marks and normalize spacing. The readings are editorial drafts.','']
     md.extend([f'[Companion reading · Daśāvatāra in Jayadeva’s order]({BASE}dashavatara.html)', ''])
+    md.extend(['## Families and episodes', ''])
+    for name, branch in BRANCHES:
+        links = ' → '.join(f'[{c.heading}]({BASE}{c.slug}.html)' for c in branch)
+        md.append(f'- {name} · {links}')
+    md.extend(['', '## Chapter guide', ''])
     for idx,c in enumerate(ORDER + [HYMN]):
         companion = c is HYMN
         number = '✦' if companion else f'{idx+1:02}'
@@ -57,7 +83,7 @@ def render(page, books, local, root, dial):
             back, onward, dest = 'index.html#time', 'manthan.html', 'Read the churning'
         chapters = ''.join(f'<a href="{k.slug}.html" {"aria-current=page" if k==c else ""}>{j:02} {STEPS[j-1]}</a>' for j,k in enumerate(ORDER,1))
         page(path,c.name,f"""<div class="wrap book"><details class="contents"><summary>{number}　{step}　 ·　 All chapters ＋</summary><div class="chapnav">{chapters}</div></details>
-<a class="song" href="dashavatara.html">दशावतार　/　Ten forms ↗</a>
+<a class="song" href="index.html#families">कथा शाखाएँ　/　Families ↗</a>　　 <a class="song" href="dashavatara.html">दशावतार　/　Ten forms ↗</a>
 <section class="bookhead"><span class="tag">{marker}　/　{c.heading}</span><h1>{c.name}</h1><p>{c.intro}</p></section>
 <div class="switch"><span>Editorial readings · select a leaf to inspect it</span><label><input type="checkbox"> हिन्दी पहले</label></div>
 {cards}<section class="bridge"><span class="tag">Between chapters</span><p>{c.boundary}</p>
@@ -78,8 +104,10 @@ def render(page, books, local, root, dial):
 <figcaption class="tag">Ṛgveda 10.129　/　118v–119r　·　Item 48</figcaption></figure></div>
 <div class="bar"><span><b>{len(ORDER):02}</b> chapters</span><span><b>{count}</b> readings</span><span><b>03</b> creation hymns</span><span><b>{len(books)}</b> manuscripts in the library</span></div>
 <section id="time"><span class="tag">The reading order　/　कथा क्रम</span><h2>From the first question to today</h2>
-<p class="lede">Start with three accounts of creation. Follow Brahmā’s lotus to the first Manu, the churning under the sixth and the family of the seventh. From there the road leads to Ayodhyā and Kurukṣetra.</p>
-<div class="thread"><a href="manu.html">01 · Svāyambhuva</a><a href="manthan.html">06 · Cākṣuṣa</a><a href="matsya.html">07 · Vaivasvata</a><a href="dashavatara.html">✦ Daśāvatāra ↗</a></div><p class="tag">Manu numbers above　 /　 Chapters below</p>
+<p class="lede">Start with three accounts of creation. Follow the first Manu’s family to Satī and Dhruva. Enter Prahlāda’s court, then trace the fourth, sixth and seventh Manus. From there the road leads to Ayodhyā and Kurukṣetra.</p>
+<div class="thread"><a href="manu.html">01 · Svāyambhuva</a><a href="gajendra.html">04 · Tāmasa</a><a href="manthan.html">06 · Cākṣuṣa</a><a href="matsya.html">07 · Vaivasvata</a><a href="dashavatara.html">✦ Daśāvatāra ↗</a></div><section id="families"><span class="tag">कथा शाखाएँ　 /　 Families and episodes</span>
+<p>Numbers above identify Manus. Follow each family below in story order. Separate rows can overlap in time.</p>{family_map()}</section>
+<p class="tag">Complete chapter guide　/　पठन क्रम</p>
 {menu}</section></div>
 <section class="light" id="sources"><div class="wrap"><span class="tag">Beyond the story</span><h2>Check the words yourself</h2>
 <p>Each reading links to the handwritten page. The short Sanskrit excerpts use normalized spelling and omit Vedic pitch marks. English and Hindi retellings await independent review. A manuscript can show what a text says. Dating a historical event requires separate evidence.</p>
@@ -113,6 +141,7 @@ STYLE = """
 .scene strong{color:var(--gold)}.scene figcaption a{text-decoration:underline;text-underline-offset:4px}
 .bridge{border-top:1px solid var(--line)}.bridge p{margin:20px 0 36px}
 @media(max-width:800px){.scene{grid-template-columns:1fr;gap:27px;padding:42px 0}.chapter{grid-template-columns:11% 1fr;align-items:start}.chapter img,.chapter>span,.switch>span{display:none}.bookhead{padding:25px 0}.chapnav{display:grid;grid-template-columns:1fr 1fr;gap:12px}.chapter p{font-size:16px}.scene img{max-height:none}.bar{flex-wrap:wrap}.bar span{width:45%}.chapter .tag{letter-spacing:1px}}
+#families{padding:32px 0 46px;scroll-margin-top:90px}#families p{color:#c7bcaa;font:17px/1.55 Georgia,serif}.families{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px 36px;margin-top:30px}.families>div{padding-left:17px;border-left:1px solid #9e7947}.families span{font:16px Georgia,serif;color:#c7bcaa}.families strong{display:block;font:24px/1.7 serif;color:var(--gold);margin-top:7px}.families a:hover{text-decoration:underline}
 .thread,.contents .chapnav{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:1em;padding:22px 0}.thread a,.contents summary,.song{color:var(--gold);font:15px/1.6 Georgia,serif;cursor:pointer}.thread a{border-top:1px solid #987644;padding:16px 0}.thread a:hover,.song:hover{color:white}.contents{padding:22px 0 12px}.song{display:inline-block;margin-bottom:14px}.contents .chapnav a{padding:7px 0}
 @supports(animation-timeline:view()){.scene,.chapter{animation:reveal ease-out both;animation-timeline:view();animation-range:entry 0% entry 25%}}
 """

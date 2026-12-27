@@ -50,7 +50,7 @@ ORIGINS = [
  verse('Earth on the tusks','3.13.30–34','47r','सितदन्तकोट्या',
  'The search reaches the submerged earth. Varāha lifts her on his tusks and rises. The animal features have carried the action all the way from the search by smell to the means of lifting the earth.',
  'वराह जल के नीचे पृथ्वी तक पहुँचते हैं। वे उसे दाढ़ों के सिरे पर उठाकर ऊपर आते हैं। पहले गन्ध से खोजने और फिर दाढ़ों से उठाने में वराह रूप का अर्थ खुलता है।')
- ],'The next Manu is a successor. To follow the story beyond this family we need a measure larger than a human generation.'),
+ ],'Follow the first Manu’s daughter Prasūti to the household of Dakṣa, then his son Uttānapāda to the story of Dhruva. These are two branches of the family.'),
  Chapter('manvantara','मन्वन्तर','The first four Manus',
  'A yuga, a Manu’s reign and a day of Brahmā describe different spans. Follow the changes of Manu, Indra and the sages to the rescue of Gajendra.',[
  verse('Four ages make one cycle','3.11.18–21','40r','कृतं त्रेता द्वापरं च',

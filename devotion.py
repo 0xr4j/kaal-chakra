@@ -1,0 +1,96 @@
+"""The Bhāgavata tells these families separately. No cross-family dates implied."""
+from journey import Chapter
+from purana import verse
+
+
+DHRUVA = Chapter('dhruva','ध्रुव','The boy who wanted a place',
+ 'Uttānapāda’s branch · Dhruva wants to sit on his father’s lap. By the time he is offered a place around which the heavens turn, he has begun to question what he asked for.',[
+ verse('Two mothers, two sons','4.8.6–10','23r','सुनीतिः सुरुचिश्च',
+ 'Uttānapāda, son of the first Manu, has two wives. Sunīti is Dhruva’s mother. Suruci, the favourite, is Uttama’s mother. One day Uttama is sitting on the king’s lap. Dhruva tries to climb up too. His father does not take him up.',
+ 'पहले मनु के पुत्र उत्तानपाद की दो पत्नियाँ हैं। सुनीति ध्रुव की माता हैं। राजा की प्रिय सुरुचि के पुत्र उत्तम हैं। उत्तम पिता की गोद में बैठे हैं। ध्रुव भी चढ़ना चाहते हैं पर पिता उन्हें नहीं उठाते।'),
+ verse('What Suruci says a child must change','4.8.12–18','23v','तपसाराध्य',
+ 'Suruci tells the child to worship the Lord and seek birth in her womb if he wants the royal seat. His father stays silent. Dhruva runs to Sunīti in tears. Hearing the story, she weeps too, then warns him against wishing harm to another.',
+ 'सुरुचि कहती हैं कि राजासन चाहिए तो तप करके भगवान से उनके गर्भ से जन्म माँगो। पिता चुप रहते हैं। ध्रुव रोते हुए सुनीति के पास जाते हैं। बात सुनकर वे भी रोती हैं, फिर पुत्र को किसी का अनिष्ट न चाहने को कहती हैं।'),
+ verse('Sunīti redirects the question','4.8.19–23','24r','पद्मपलाशलोचन',
+ 'Sunīti cannot change the circumstances of his birth. She takes up one part of Suruci’s words. Seek the lotus-eyed Lord, she tells him, recalling the path of his grandfather Manu. Dhruva leaves the city.',
+ 'सुनीति जन्म की परिस्थिति नहीं बदल सकतीं। वे सुरुचि की बात में से एक अंश चुनती हैं। अपने पितामह मनु का उदाहरण देकर वे ध्रुव को कमलनयन भगवान की शरण लेने को कहती हैं। ध्रुव नगर छोड़ देते हैं।'),
+ verse('A child refuses an easy answer','4.8.34–40','24v','जनन्याभिहितः पन्थाः',
+ 'Nārada has counselled contentment. Dhruva admits that the advice does not reach a heart pierced by Suruci’s words. He wants a place beyond any his ancestors attained. Hearing that resolve, Nārada endorses the path his mother suggested.',
+ 'नारद ने सन्तोष का उपदेश दिया है। ध्रुव कहते हैं कि सुरुचि के शब्दों से बिंधे मन में वह बात ठहरती नहीं। वे ऐसा स्थान चाहते हैं जहाँ उनके पूर्वज भी नहीं पहुँचे। उनका निश्चय सुनकर नारद माँ के बताए मार्ग की पुष्टि करते हैं।'),
+ verse('A mantra and materials close at hand','4.8.54–58','25v','ॐ नमो भगवते वासुदेवाय',
+ 'Nārada gives the twelve-syllable invocation to Vāsudeva. The instructions take account of place and season. Water, flowers, forest fruits and leaves are among the offerings available to the child away from the palace.',
+ 'नारद वासुदेव का द्वादशाक्षर मन्त्र देते हैं। पूजा में देश और समय का ध्यान है। राजमहल से दूर बालक को मिल सकने वाले जल, फूल, वनफल और पत्तों का भी विधान है।'),
+ verse('The child opens his eyes','4.9.1–5','27r','शङ्खेन',
+ 'The form held in meditation disappears from Dhruva’s heart. He opens his eyes and sees it before him. Eager to speak, the child cannot find words. The Lord touches his cheek with the conch.',
+ 'ध्यान में हृदय के भीतर दिख रहा रूप अचानक ओझल हो जाता है। ध्रुव आँख खोलते हैं तो वही रूप सामने है। स्तुति की इच्छा है पर शब्द नहीं मिलते। भगवान शंख से उनके गाल को छूते हैं।'),
+ verse('A fixed place among moving lights','4.9.19–23','28v','ग्रहर्क्षताराणां',
+ 'The Lord describes a position about which planets, constellations and stars revolve like cattle around a central post. Dhruva must first return to the kingdom. His father will retire and put him in charge.',
+ 'भगवान ऐसा स्थान बताते हैं जिसके चारों ओर ग्रह, नक्षत्र और तारे वैसे घूमते हैं जैसे खूँटे के चारों ओर पशु। ध्रुव को पहले राज्य में लौटना है। पिता उन्हें राज्य सौंपकर वन जाएँगे।'),
+ verse('What he regrets','4.9.30–35','29v','ध्रुव उवाच',
+ 'After the encounter Dhruva judges his own request. He reached the one who can end bondage yet asked for a position. He remembers how anger made him treat his brother as a rival.',
+ 'दर्शन के बाद ध्रुव अपनी माँग पर विचार करते हैं। बन्धन काटने वाले को पाकर भी उन्होंने पद माँगा। वे स्मरण करते हैं कि क्रोध के कारण उन्होंने भाई को प्रतिद्वन्द्वी माना।'),
+ verse('Uttama does not return','4.10.3–6','31r','उत्तमस्तु',
+ 'Years later a Yakṣa kills Uttama on a hunt. Suruci goes looking for her son and dies in a forest fire. Dhruva marches north against the Yakṣas. The earlier warning about wishing harm has become urgent again.',
+ 'वर्षों बाद शिकार पर गए उत्तम को एक यक्ष मार देता है। पुत्र को खोजती सुरुचि की वन की आग में मृत्यु हो जाती है। ध्रुव यक्षों के विरुद्ध उत्तर की ओर चल पड़ते हैं। अब माँ की पुरानी चेतावनी फिर अर्थ रखती है।'),
+ verse('One killer, many victims','4.11.6–10','32v','मनुरुवाच',
+ 'Svāyambhuva Manu intervenes. One Yakṣa killed his brother. Why has Dhruva killed so many who had no part in it? Manu asks his grandson to stop. The boy taught not to wish harm is now the king with the power to inflict it.',
+ 'स्वायम्भुव मनु हस्तक्षेप करते हैं। भाई को एक यक्ष ने मारा था। इतने निर्दोष लोगों का वध क्यों हुआ? मनु अपने पौत्र को रोकते हैं। जिसे माँ ने किसी का अनिष्ट न चाहने को कहा था, आज उसी राजा के हाथ में दूसरों का जीवन है।'),
+ verse('Where is his mother?','4.12.29–35','36r','सुनीतिं',
+ 'As Dhruva ascends the celestial vehicle he remembers Sunīti. Can he leave without the mother who first showed him the way? His escorts show him another vehicle moving ahead. She is already travelling before him.',
+ 'दिव्य विमान पर चढ़ते समय ध्रुव को सुनीति याद आती हैं। जिन्होंने पहले मार्ग दिखाया उन्हें छोड़कर कैसे जाएँ? साथ आए पार्षद आगे जाता दूसरा विमान दिखाते हैं। माँ उनसे पहले ही उस मार्ग पर चल रही हैं।')
+ ],'We now leave Uttānapāda’s descendants. Book VII tells Prahlāda’s childhood in a different family. The order between the two boys is a reading choice.')
+
+
+PRAHLADA = Chapter('prahlada','प्रह्लाद','A lesson learned before birth',
+ 'The family of Hiraṇyakaśipu · Prahlāda’s teachers cannot work out where he learned devotion to Viṣṇu. His answer takes us back to the time before he was born.',[
+ verse('A king tries to close every exit','7.3.35–38','12r','नान्तर्बहिर्दिवा नक्तम्',
+ 'Hiraṇyakaśipu frames his request to Brahmā as a series of exclusions. He seeks protection indoors and out, by day and night, on earth and in the sky, from weapons, human beings and animals. Remember these pairs when the king later points at a pillar.',
+ 'हिरण्यकशिपु ब्रह्मा के सामने अपनी माँग कई शर्तों में रखते हैं। भीतर या बाहर, दिन या रात, धरती या आकाश में, शस्त्र, मनुष्य या पशु से मृत्यु न हो। आगे जब वे खम्भे की ओर संकेत करें तब ये जोड़ियाँ याद रखें।'),
+ verse('Kayādhu is taken away','7.7.2–7','20v','मातरं',
+ 'Prahlāda later explains to his classmates that the gods attacked while his father was away practising austerity. Indra seized his pregnant mother Kayādhu. Nārada met them on the road and challenged the detention of an innocent woman.',
+ 'प्रह्लाद सहपाठियों को बताते हैं कि पिता के तप के समय देवताओं ने आक्रमण किया। इन्द्र उनकी गर्भवती माँ कयाधू को ले चले। रास्ते में नारद मिले और उन्होंने निर्दोष स्त्री को ले जाने पर आपत्ति की।'),
+ verse('Two listeners in the hermitage','7.7.8–16','21r','नारद',
+ 'Indra fears the child she carries. Nārada tells him the child is devoted to the Lord. Released, Kayādhu stays in the hermitage. Nārada teaches her and the unborn child. This is Prahlāda’s own explanation of his earliest teacher.',
+ 'इन्द्र को गर्भस्थ बालक से भय है। नारद उसे भगवान का भक्त बताते हैं। मुक्त होकर कयाधू आश्रम में रहती हैं। नारद माँ और गर्भस्थ शिशु दोनों को उपदेश देते हैं। स्वयं प्रह्लाद अपने पहले गुरु का परिचय ऐसे देते हैं।'),
+ verse('Nine answers to one question','7.5.22–24','15v','श्रवणं कीर्तनं विष्णोः',
+ 'Asked by his father what he has learned best, Prahlāda names nine ways of devotion to Viṣṇu. Listen, sing, remember, serve the feet, worship, bow, serve as a servant, be a friend and offer oneself. His answer ends with the whole person as the offering.',
+ 'पिता पूछते हैं कि सबसे अच्छा क्या सीखा। प्रह्लाद विष्णु की भक्ति के नौ रूप गिनाते हैं। श्रवण, कीर्तन, स्मरण, पादसेवन, अर्चन, वन्दन, दास्य, सख्य और आत्मनिवेदन। अन्तिम अर्पण स्वयं अपना है।'),
+ verse('The teachers deny responsibility','7.5.25–30','16r','गुरु',
+ 'The king turns on the teacher. The teacher insists that neither he nor anyone else at school supplied this answer. Hiraṇyakaśipu asks the boy directly how his mind came to rest on Viṣṇu.',
+ 'राजा गुरु पर क्रोधित होते हैं। गुरु कहते हैं कि यह बात उन्होंने या विद्यालय में किसी और ने नहीं सिखाई। हिरण्यकशिपु सीधे बालक से पूछते हैं कि उसकी बुद्धि विष्णु में कैसे लगी।'),
+ verse('Weapons fail','7.5.37–42','17r','शूल',
+ 'The king orders his attendants to kill his son. They attack with spears. Prahlāda’s concentration holds. The narrative compares the failure of their efforts to the futility of good deeds done by someone without inward discipline.',
+ 'राजा सेवकों को पुत्र के वध की आज्ञा देते हैं। वे शूलों से प्रहार करते हैं। प्रह्लाद का ध्यान अडिग रहता है। कथावाचक निष्फल प्रहारों की तुलना असंयमी व्यक्ति के व्यर्थ गए शुभ कर्मों से करते हैं।'),
+ verse('The moment the teachers leave','7.5.55–57 and 7.6.1–2','18r','कौमार आचरेत्प्राज्ञो',
+ 'When the teachers leave, the children call Prahlāda to play. He gathers them to speak instead. Begin while young, he says. A human life is difficult to obtain and uncertain in length. His classmates will ask how he came by this knowledge.',
+ 'गुरु बाहर जाते हैं तो बच्चे प्रह्लाद को खेलने बुलाते हैं। वे सबको पास बैठाकर कहते हैं कि बाल्यकाल से ही भागवत धर्म का आचरण करो। मनुष्य जन्म दुर्लभ है और आयु अनिश्चित। यहीं से सहपाठियों के मन में उनके ज्ञान का प्रश्न उठता है।')
+ ],'The argument moves from the classroom back to the court. The king wants to know whose strength allows his son to disobey him.')
+
+
+NARASIMHA = Chapter('narasimha','नरसिंह','Is he in this pillar?',
+ 'The court of Hiraṇyakaśipu · The question of where divine power is present becomes a challenge to show it in one particular place.',[
+ verse('Whose strength?','7.8.7–12','24v','न केवलं मे',
+ 'Prahlāda answers that the source of his strength is also the source of his father’s. He urges the king to master his own mind. Hiraṇyakaśipu hears the suggestion of another ruler as an insult.',
+ 'प्रह्लाद कहते हैं कि जो मेरे बल का स्रोत है वही आपके बल का भी है। वे पिता से अपने मन को वश में करने को कहते हैं। दूसरे स्वामी की बात हिरण्यकशिपु को अपमान लगती है।'),
+ verse('A sound without a visible source','7.8.14–17','25r','मुष्टिना',
+ 'If the Lord is everywhere, why does he not appear in this pillar? The king strikes it with his fist. A sound shakes the assembly. Even the king who struck the blow cannot locate the source of the noise.',
+ 'यदि भगवान सब जगह हैं तो इस खम्भे में क्यों नहीं दिखते? राजा मुट्ठी से खम्भे पर चोट करते हैं। सभा को हिला देने वाली ध्वनि होती है। प्रहार करने वाले राजा भी उसका स्रोत नहीं पहचान पाते।'),
+ verse('Neither animal nor man','7.8.18–23','25v','न मृगं न मानुषम्',
+ 'The narrator ties the appearance to the truth of the devotee’s words. From the pillar comes a form that resists the king’s categories. He looks at its face, mane and enormous mouth and tries to decide what kind of being he sees.',
+ 'कथावाचक इस प्राकट्य को भक्त के वचन की सत्यता से जोड़ते हैं। खम्भे से ऐसा रूप प्रकट होता है जो राजा की बनाई श्रेणियों में नहीं आता। वे मुख, अयाल और विशाल मुँह देखकर पहचानने का प्रयत्न करते हैं कि यह कौन है।'),
+ verse('At the doorway','7.8.24–29','26r','नखैः',
+ 'The king attacks. After a struggle Nṛsiṃha catches him, lays him across his thighs at the doorway and kills him with his nails. Compare the setting, the support beneath the king and the instrument with the protections he asked for.',
+ 'राजा आक्रमण करते हैं। संघर्ष के बाद नृसिंह उन्हें पकड़कर द्वार पर अपनी जाँघों पर रखते हैं और नखों से वध करते हैं। स्थान, शरीर के नीचे के आधार और नखों को पहले माँगी गई शर्तों के साथ पढ़ें।'),
+ verse('The smallest person comes forward','7.9.1–3','28v','प्रह्लाद',
+ 'The assembled gods dare not approach the furious form. Even Śrī hesitates. Brahmā asks Prahlāda to go forward and calm the one whose anger arose against his father.',
+ 'एकत्र देवता क्रुद्ध रूप के पास जाने का साहस नहीं करते। श्री भी ठिठकती हैं। ब्रह्मा प्रह्लाद को आगे जाकर उन भगवान को शान्त करने को कहते हैं जिनका क्रोध उनके पिता पर हुआ था।'),
+ verse('A hand on the child’s head','7.9.5–8','29r','प्रह्लाद उवाच',
+ 'Prahlāda falls at his feet. Nṛsiṃha lifts him and places a hand on his head. The boy who could not be harmed by weapons now trembles with devotion as he begins to speak.',
+ 'प्रह्लाद चरणों में गिरते हैं। नृसिंह उन्हें उठाकर सिर पर हाथ रखते हैं। जिस बालक को शस्त्र हानि न पहुँचा सके वह अब भक्ति से भावविह्वल होकर स्तुति आरम्भ करता है।'),
+ verse('A request for his father','7.10.15–17','33r','पिता',
+ 'Prahlāda remembers the anger and abuse his father directed against the Lord and against him. He asks that his father be freed from the consequences. His last concern here is for the person who ordered his death.',
+ 'प्रह्लाद याद करते हैं कि पिता ने भगवान और उनके प्रति कितना रोष दिखाया था। वे पिता को उन अपराधों के फल से मुक्त करने की प्रार्थना करते हैं। अपनी मृत्यु की आज्ञा देने वाले के ही लिए वे वर माँगते हैं।'),
+ verse('The son performs the rites','7.10.22–24','33v','पितुः',
+ 'Nṛsiṃha instructs Prahlāda to perform his father’s funeral rites and take up his responsibilities as ruler. The story returns from a cosmic confrontation to the duties of a son.',
+ 'नृसिंह प्रह्लाद को पिता के अन्त्येष्टि कर्म करने और राजकाज सँभालने को कहते हैं। विराट संघर्ष के बाद कथा एक पुत्र के कर्तव्य पर लौटती है।')
+ ],'Book VII supplied this family story. Book VIII now gives an explicit sequence of Manus. The chapter numbers here mark a reading route across those two accounts.')
